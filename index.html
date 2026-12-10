@@ -1,0 +1,1053 @@
+>html<
+<DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siddiqui Departmental Store & Official Bazaar | Kabirwala</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        urdu: ['Noto Nastaliq Urdu', 'serif'],
+                    },
+                    colors: {
+                        brandBlack: '#111827',
+                        brandDark: '#0B0F19',
+                        brandGold: '#F59E0B',
+                        brandGoldHover: '#D97706',
+                        brandLight: '#F3F4F6',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar & Smooth Utilities */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111827;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #F59E0B;
+            border-radius: 9999px;
+        }
+        .urdu-text {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            line-height: 2.1;
+        }
+        .glass-nav {
+            background: rgba(17, 24, 39, 0.96);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-brandLight text-gray-800 font-sans antialiased selection:bg-brandGold selection:text-brandBlack">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-brandGold text-brandBlack text-xs sm:text-sm font-semibold py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Nawan Shaher Chowk, Kabirwala, District Khanewal | کبیروالا اور پورے پاکستان میں ڈیلیوری</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:03063036421" class="hover:underline font-bold"><i class="fa-solid fa-phone mr-1"></i>0306-3036421</a>
+                <span class="hidden md:inline">|</span>
+                <a href="tel:03136701631" class="hidden md:inline hover:underline font-bold">0313-6701631</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 glass-nav text-white shadow-lg border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Custom Brand SVG Logo + Name -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="relative w-12 h-12 sm:w-14 sm:h-14 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <!-- Custom Vector Logo: Black Shield/Circle with Gold Accent & Bold S Monogram -->
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-md" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#FBBF24"/>
+                                    <stop offset="50%" stop-color="#F59E0B"/>
+                                    <stop offset="100%" stop-color="#B45309"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Outer Black Circle -->
+                            <circle cx="50" cy="50" r="47" fill="#111827" stroke="url(#goldGrad)" stroke-width="4"/>
+                            <!-- Inner Gold Accent Ring -->
+                            <circle cx="50" cy="50" r="39" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="6 3"/>
+                            <!-- Bold Geometric 'S' Monogram -->
+                            <path d="M63 34 C63 26, 37 26, 37 36 C37 46, 65 44, 65 59 C65 72, 35 72, 35 61" 
+                                  fill="none" stroke="url(#goldGrad)" stroke-width="9" stroke-linecap="round"/>
+                            <!-- Crown / Star Accent at Top -->
+                            <polygon points="50,15 52,20 57,20 53,23 54,28 50,25 46,28 47,23 43,20 48,20" fill="#FBBF24"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-base sm:text-xl font-extrabold tracking-tight text-white leading-tight">
+                            SIDDIQUI <span class="text-brandGold">DEPARTMENTAL</span>
+                        </span>
+                        <span class="block text-[11px] sm:text-xs font-medium tracking-widest text-gray-300 uppercase">
+                            Store & Official Bazaar
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#home" class="text-gray-200 hover:text-brandGold transition">Home</a>
+                    <a href="#categories" class="text-gray-200 hover:text-brandGold transition">Categories</a>
+                    <a href="#products" class="text-gray-200 hover:text-brandGold transition">Shop Products</a>
+                    <a href="#installments" class="text-gray-200 hover:text-brandGold transition">Easy Installments</a>
+                    <a href="#order-form" class="text-brandGold font-semibold hover:text-yellow-300 transition">Order Form</a>
+                    <a href="#contact" class="text-gray-200 hover:text-brandGold transition">Contact</a>
+                </nav>
+
+                <!-- Action Buttons: Cart & Mobile Menu -->
+                <div class="flex items-center gap-3">
+                    <a href="#order-form" class="hidden sm:inline-flex items-center gap-2 bg-brandGold hover:bg-brandGoldHover text-brandBlack font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition shadow-md">
+                        <i class="fa-solid fa-bolt"></i> Quick Order
+                    </a>
+
+                    <!-- Cart Drawer Trigger -->
+                    <button onclick="toggleCart()" aria-label="Open Shopping Cart" class="relative p-3 bg-gray-800 hover:bg-gray-700 text-white rounded-xl transition border border-gray-700">
+                        <i class="fa-solid fa-cart-shopping text-brandGold text-lg"></i>
+                        <span id="cart-badge" class="absolute -top-1.5 -right-1.5 bg-brandGold text-brandBlack text-xs font-extrabold w-5 h-5 flex items-center justify-center rounded-full shadow">
+                            0
+                        </span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-3 bg-gray-800 hover:bg-gray-700 text-white rounded-xl border border-gray-700">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brandBlack border-t border-gray-800 px-4 pt-3 pb-5 space-y-2">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-brandGold font-medium">Home / ہوم</a>
+            <a href="#categories" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-brandGold font-medium">Categories / کیٹیگریز</a>
+            <a href="#products" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-brandGold font-medium">Products / مصنوعات</a>
+            <a href="#installments" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-brandGold font-medium">Easy Installments / آسان اقساط</a>
+            <a href="#order-form" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg bg-brandGold text-brandBlack font-bold">Online Order Form / آن لائن آرڈر کریں</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-gray-800 hover:text-brandGold font-medium">Contact & Location / رابطہ کریں</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-brandBlack text-white overflow-hidden">
+        <!-- Decorative Background Pattern -->
+        <div class="absolute inset-0 opacity-15 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-brandGold rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 bg-yellow-600 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-gray-800/90 border border-brandGold/40 text-brandGold px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brandGold animate-ping"></span>
+                        Kabirwala's #1 Trusted Mega Store & Official Bazaar
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
+                        Siddiqui Departmental Store <span class="text-brandGold">& Official Bazaar</span>
+                    </h1>
+
+                    <p class="urdu-text text-xl sm:text-2xl text-yellow-400 font-bold">
+                        گھریلو راشن، موبائل فونز، الیکٹرانکس اور روزمرہ کی تمام اشیاء نقد اور آسان اقساط پر دستیاب ہیں
+                    </p>
+
+                    <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        From daily kitchen groceries and cosmetics to latest smartphones and home appliances — shop 100% genuine products at wholesale prices with fast doorstep delivery in Kabirwala & across Pakistan.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#products" class="w-full sm:w-auto px-8 py-4 bg-brandGold hover:bg-brandGoldHover text-brandBlack font-extrabold rounded-xl shadow-lg shadow-amber-500/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-bag-shopping"></i> Explore Store
+                        </a>
+                        <a href="#order-form" class="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 text-white border border-gray-600 font-bold rounded-xl transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-file-pen text-brandGold"></i> Direct Order Form
+                        </a>
+                    </div>
+
+                    <!-- Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gray-800 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brandGold">100%</p>
+                            <p class="text-xs text-gray-400">Original Products</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brandGold">Easy</p>
+                            <p class="text-xs text-gray-400">Monthly Installments</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brandGold">Fast</p>
+                            <p class="text-xs text-gray-400">Home Delivery</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Feature Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-gray-900/90 border border-gray-800 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="absolute -top-4 right-6 bg-brandGold text-brandBlack text-xs font-black uppercase px-3 py-1 rounded-full shadow">
+                            Official Store Hub
+                        </div>
+                        
+                        <div class="flex items-center gap-4 mb-6 pb-6 border-b border-gray-800">
+                            <div class="w-16 h-16 rounded-2xl bg-brandBlack border-2 border-brandGold flex items-center justify-center flex-shrink-0">
+                                <span class="text-3xl font-black text-brandGold">S</span>
+                            </div>
+                            <div>
+                                <h2 class="text-lg font-bold text-white">Nawan Shaher Chowk</h2>
+                                <p class="text-sm text-gray-400">Kabirwala, District Khanewal</p>
+                                <span class="inline-block mt-1 text-xs text-emerald-400 font-semibold">
+                                    <i class="fa-solid fa-circle text-[8px] mr-1"></i> Open Now: 8:00 AM – 11:00 PM
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Quick Contact Helplines -->
+                        <div class="space-y-3">
+                            <p class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Official Order & Inquiry Helplines</p>
+                            
+                            <a href="tel:03063036421" class="flex items-center justify-between p-3.5 rounded-xl bg-gray-800/80 hover:bg-gray-800 border border-gray-700 transition group">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-brandGold/20 text-brandGold flex items-center justify-center">
+                                        <i class="fa-solid fa-phone"></i>
+                                    </span>
+                                    <div>
+                                        <p class="text-sm font-bold text-white group-hover:text-brandGold transition">0306-3036421</p>
+                                        <p class="text-[11px] text-gray-400">Primary Sales & WhatsApp</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-gray-500 group-hover:text-brandGold text-xs"></i>
+                            </a>
+
+                            <a href="tel:03136701631" class="flex items-center justify-between p-3.5 rounded-xl bg-gray-800/80 hover:bg-gray-800 border border-gray-700 transition group">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-brandGold/20 text-brandGold flex items-center justify-center">
+                                        <i class="fa-solid fa-mobile-screen-button"></i>
+                                    </span>
+                                    <div>
+                                        <p class="text-sm font-bold text-white group-hover:text-brandGold transition">0313-6701631</p>
+                                        <p class="text-[11px] text-gray-400">Installments & Electronics Desk</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-gray-500 group-hover:text-brandGold text-xs"></i>
+                            </a>
+
+                            <a href="tel:03091063394" class="flex items-center justify-between p-3.5 rounded-xl bg-gray-800/80 hover:bg-gray-800 border border-gray-700 transition group">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-brandGold/20 text-brandGold flex items-center justify-center">
+                                        <i class="fa-solid fa-truck-fast"></i>
+                                    </span>
+                                    <div>
+                                        <p class="text-sm font-bold text-white group-hover:text-brandGold transition">0309-1063394</p>
+                                        <p class="text-[11px] text-gray-400">Home Delivery & Grocery Desk</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-gray-500 group-hover:text-brandGold text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Strip -->
+    <section class="bg-white border-b border-gray-200 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-brandLight">
+                    <div class="w-12 h-12 rounded-xl bg-brandBlack text-brandGold flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brandBlack text-sm">100% Genuine Brands</h3>
+                        <p class="text-xs text-gray-600">Sealed & verified original items</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-brandLight">
+                    <div class="w-12 h-12 rounded-xl bg-brandBlack text-brandGold flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brandBlack text-sm">Easy Installment Plans</h3>
+                        <p class="text-xs text-gray-600">آسان ماہانہ اقساط پر موبائل و الیکٹرانکس</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-brandLight">
+                    <div class="w-12 h-12 rounded-xl bg-brandBlack text-brandGold flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-truck"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brandBlack text-sm">Same-Day Kabirwala Delivery</h3>
+                        <p class="text-xs text-gray-600">Fast courier nationwide across Pakistan</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-brandLight">
+                    <div class="w-12 h-12 rounded-xl bg-brandBlack text-brandGold flex items-center justify-center text-xl flex-shrink-0">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brandBlack text-sm">Direct WhatsApp Support</h3>
+                        <p class="text-xs text-gray-600">Send grocery list & get instant bill</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-brandGold font-bold uppercase tracking-wider text-xs">One-Stop Mega Bazaar</span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-brandBlack mt-1">Shop by Department</h2>
+            <p class="text-gray-600 text-sm sm:text-base mt-2">Select a category below to filter products or add items directly to your order list.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+            <button onclick="filterCategory('groceries')" class="group bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl border border-gray-200 hover:border-brandGold transition text-center">
+                <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-100 text-brandGold group-hover:bg-brandBlack transition flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+                <h3 class="font-bold text-brandBlack text-sm sm:text-base">Departmental & Grocery</h3>
+                <p class="text-xs text-gray-500 mt-1">گھریلو راشن، آٹا، گھی، چاول</p>
+            </button>
+
+            <button onclick="filterCategory('electronics')" class="group bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl border border-gray-200 hover:border-brandGold transition text-center">
+                <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-100 text-brandGold group-hover:bg-brandBlack transition flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-mobile-retro"></i>
+                </div>
+                <h3 class="font-bold text-brandBlack text-sm sm:text-base">Mobiles & Gadgets</h3>
+                <p class="text-xs text-gray-500 mt-1">اسمارٹ فونز، واچز، ایئربڈز</p>
+            </button>
+
+            <button onclick="filterCategory('installments')" class="group bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl border border-gray-200 hover:border-brandGold transition text-center">
+                <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-100 text-brandGold group-hover:bg-brandBlack transition flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <h3 class="font-bold text-brandBlack text-sm sm:text-base">Easy Installments</h3>
+                <p class="text-xs text-gray-500 mt-1">آسان ماہانہ اقساط پیکجز</p>
+            </button>
+
+            <button onclick="filterCategory('cosmetics')" class="group bg-white p-6 rounded-2xl shadow-sm hover:shadow-xl border border-gray-200 hover:border-brandGold transition text-center">
+                <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-100 text-brandGold group-hover:bg-brandBlack transition flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-spray-can-sparkles"></i>
+                </div>
+                <h3 class="font-bold text-brandBlack text-sm sm:text-base">Cosmetics & Daily Care</h3>
+                <p class="text-xs text-gray-500 mt-1">کاسمیٹکس، پرفیومز، ہوم کیئر</p>
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Products Storefront -->
+    <section id="products" class="py-12 bg-white border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-brandGold font-bold uppercase tracking-wider text-xs">Official Bazaar Catalog</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-brandBlack mt-1">Featured Store Products</h2>
+                </div>
+
+                <!-- Filter Tabs & Search -->
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <div class="relative">
+                        <input type="text" id="product-search" onkeyup="renderProducts()" placeholder="Search items (e.g. Oil, Mobile, Rice)..." 
+                               class="w-full sm:w-64 pl-10 pr-4 py-2.5 bg-brandLight border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-brandGold">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-gray-400 text-sm"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex flex-wrap gap-2 mb-8" id="category-tabs">
+                <button onclick="setCategory('all')" data-cat="all" class="cat-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brandBlack text-brandGold transition">
+                    All Products
+                </button>
+                <button onclick="setCategory('groceries')" data-cat="groceries" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brandLight text-gray-700 hover:bg-gray-200 transition">
+                    Departmental & Groceries
+                </button>
+                <button onclick="setCategory('electronics')" data-cat="electronics" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brandLight text-gray-700 hover:bg-gray-200 transition">
+                    Mobiles & Electronics
+                </button>
+                <button onclick="setCategory('installments')" data-cat="installments" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brandLight text-gray-700 hover:bg-gray-200 transition">
+                    Easy Installments
+                </button>
+                <button onclick="setCategory('cosmetics')" data-cat="cosmetics" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brandLight text-gray-700 hover:bg-gray-200 transition">
+                    Cosmetics & Care
+                </button>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Easy Installment Facility Banner -->
+    <section id="installments" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-brandBlack rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden shadow-2xl border border-gray-800">
+            <div class="absolute right-0 top-0 w-72 h-72 bg-brandGold/15 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                <div class="lg:col-span-8 space-y-4">
+                    <span class="inline-block bg-brandGold text-brandBlack text-xs font-black px-3 py-1 rounded-full uppercase">
+                        آسان اقساط پروگرام • Kabirwala Special
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight">
+                        Buy Smartphones, LED TVs & Home Appliances on <span class="text-brandGold">Easy Monthly Installments</span>
+                    </h2>
+                    <p class="text-gray-300 text-sm sm:text-base">
+                        Minimal documentation, quick verification in Kabirwala & surrounding areas, and flexible 3 to 12-month installment plans. Select "Easy Installment Inquiry" in the order form below to apply instantly!
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2 text-xs sm:text-sm text-gray-200">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brandGold"></i> CNIC Verification Only</span>
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brandGold"></i> Low Advance Payment</span>
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brandGold"></i> Official Brand Warranty</span>
+                    </div>
+                </div>
+                <div class="lg:col-span-4 text-center lg:text-right">
+                    <a href="#order-form" onclick="presetInstallmentOrder()" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-4 bg-brandGold hover:bg-brandGoldHover text-brandBlack font-extrabold rounded-xl shadow-lg transition">
+                        <i class="fa-solid fa-file-signature"></i> Apply for Installment
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Complete Online Order Form Section (آرڈر فارم) -->
+    <section id="order-form" class="py-14 bg-white border-t border-gray-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-brandGold font-bold uppercase tracking-wider text-xs">Fast & Secure Checkout</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-brandBlack mt-1">Online Order Form <span class="urdu-text text-xl sm:text-2xl text-brandGold mr-2">(آن لائن آرڈر فارم)</span></h2>
+                <p class="text-gray-600 text-sm sm:text-base mt-2">
+                    Items from your shopping cart automatically appear below. You can also type your complete monthly grocery list or product names directly!
+                </p>
+            </div>
+
+            <div class="bg-brandLight rounded-3xl p-6 sm:p-10 shadow-xl border border-gray-200">
+                <form id="siddiqui-order-form" onsubmit="handleOrderSubmit(event)" class="space-y-6">
+                    
+                    <!-- Customer Personal Details -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="cust-name" class="block text-sm font-bold text-brandBlack mb-2">
+                                Full Name / مکمل نام <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="cust-name" required placeholder="e.g. Muhammad Ahmed"
+                                   class="w-full px-4 py-3.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold">
+                        </div>
+
+                        <div>
+                            <label for="cust-phone" class="block text-sm font-bold text-brandBlack mb-2">
+                                Mobile / WhatsApp Number / موبائل نمبر <span class="text-red-500">*</span>
+                            </label>
+                            <input type="tel" id="cust-phone" required placeholder="e.g. 0300-1234567"
+                                   class="w-full px-4 py-3.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold">
+                        </div>
+                    </div>
+
+                    <!-- Delivery Location & Payment Method -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="cust-city" class="block text-sm font-bold text-brandBlack mb-2">
+                                City / Delivery Zone / شہر یا علاقہ <span class="text-red-500">*</span>
+                            </label>
+                            <select id="cust-city" onchange="updateOrderSummaryText()" class="w-full px-4 py-3.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold">
+                                <option value="Kabirwala City (Same-Day Delivery)">Kabirwala City / Nawan Shaher (Same-Day Delivery)</option>
+                                <option value="Tehsil Kabirwala / Rural Areas">Tehsil Kabirwala / Surrounding Chakook</option>
+                                <option value="Khanewal District">Khanewal / Multan / Abdul Hakim</option>
+                                <option value="Nationwide Pakistan Courier">Other City in Pakistan (Nationwide Delivery)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="payment-method" class="block text-sm font-bold text-brandBlack mb-2">
+                                Payment Method / ادائیگی کا طریقہ <span class="text-red-500">*</span>
+                            </label>
+                            <select id="payment-method" class="w-full px-4 py-3.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold">
+                                <option value="Cash on Delivery (COD)">Cash on Delivery (کیش آن ڈیلیوری)</option>
+                                <option value="EasyPaisa / JazzCash">EasyPaisa / JazzCash Transfer</option>
+                                <option value="Bank Transfer">Online Bank Transfer</option>
+                                <option value="Easy Installment Inquiry">Easy Monthly Installment Plan (آسان اقساط)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Complete Street Address -->
+                    <div>
+                        <label for="cust-address" class="block text-sm font-bold text-brandBlack mb-2">
+                            Complete Delivery Address / مکمل پتہ <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="cust-address" required placeholder="House #, Street / Mohalla, Near Landmark, Kabirwala..."
+                               class="w-full px-4 py-3.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold">
+                    </div>
+
+                    <!-- Order Items List (Synced with Cart + Manual Input) -->
+                    <div>
+                        <div class="flex flex-wrap justify-between items-center mb-2 gap-2">
+                            <label for="order-items-box" class="block text-sm font-bold text-brandBlack">
+                                Order Items / سامان کی تفصیل (Cart Items + Custom List) <span class="text-red-500">*</span>
+                            </label>
+                            <button type="button" onclick="syncCartToForm(true)" class="text-xs font-bold text-amber-700 hover:text-brandBlack bg-amber-100 px-3 py-1 rounded-lg transition">
+                                <i class="fa-solid fa-rotate mr-1"></i> Sync Cart Items
+                            </button>
+                        </div>
+                        <textarea id="order-items-box" rows="4" required placeholder="Write items here (e.g., 1x 5L Cooking Oil, 5kg Super Kernel Rice, 1x Redmi Smartphone) or add products from the store above..."
+                                  class="w-full px-4 py-3.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold"></textarea>
+                    </div>
+
+                    <!-- Special Instructions -->
+                    <div>
+                        <label for="order-notes" class="block text-sm font-bold text-brandBlack mb-2">
+                            Additional Notes (Optional) / خصوصی ہدایات
+                        </label>
+                        <input type="text" id="order-notes" placeholder="Preferred delivery time, brand preference, or installment duration..."
+                               class="w-full px-4 py-3 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold">
+                    </div>
+
+                    <!-- Live Estimated Bill Summary Box -->
+                    <div class="bg-brandBlack text-white p-5 rounded-2xl flex flex-col sm:flex-row justify-between items-center gap-4 border border-gray-800">
+                        <div>
+                            <p class="text-xs text-gray-400 uppercase tracking-wider">Cart Estimated Total</p>
+                            <p class="text-2xl font-black text-brandGold" id="form-total-display">Rs. 0</p>
+                            <p class="text-xs text-gray-400" id="form-delivery-note">Free delivery on Kabirwala orders above Rs. 3,000</p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+                            <button type="submit" class="px-6 py-4 bg-brandGold hover:bg-brandGoldHover text-brandBlack font-extrabold rounded-xl shadow-lg transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-circle-check"></i> Confirm Online Order
+                            </button>
+                            <button type="button" onclick="sendOrderViaWhatsApp()" class="px-6 py-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl shadow-lg transition flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-lg"></i> Order on WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Store Location Section -->
+    <section id="contact" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-brandGold font-bold uppercase tracking-wider text-xs">Visit or Call Us</span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-brandBlack mt-1">Contact & Store Address</h2>
+            <p class="text-gray-600 text-sm sm:text-base mt-2">We welcome you to visit Siddiqui Departmental Store & Official Bazaar in Kabirwala.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Store Address Card -->
+            <div class="bg-white p-7 rounded-3xl shadow-md border border-gray-200 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-brandBlack text-brandGold flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-brandBlack mb-2">Main Store Location</h3>
+                    <p class="text-gray-700 font-semibold text-base">
+                        Siddiqui Departmental Store & Official Bazaar
+                    </p>
+                    <p class="text-gray-600 text-sm mt-1">
+                        Nawan Shaher Chowk, Kabirwala,<br>District Khanewal, Punjab, Pakistan
+                    </p>
+                    <p class="urdu-text text-base text-amber-700 font-bold mt-3">
+                        نواں شہر چوک، کبیروالا، ضلع خانیوال
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-gray-100">
+                    <a href="https://maps.google.com/?q=Nawan+Shaher+Chowk+Kabirwala+Khanewal" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center gap-2 text-sm font-bold text-brandBlack hover:text-brandGold transition">
+                        <i class="fa-solid fa-map-location-dot text-brandGold"></i> Open in Google Maps <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Official Phone Numbers Card -->
+            <div class="bg-brandBlack text-white p-7 rounded-3xl shadow-xl border border-gray-800 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-brandGold text-brandBlack flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-phone-volume"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-white mb-2">Official Contact Numbers</h3>
+                    <p class="text-gray-400 text-sm mb-5">Call or WhatsApp directly for orders, rates & installment details:</p>
+                    
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between bg-gray-900 p-3 rounded-xl border border-gray-800">
+                            <a href="tel:03063036421" class="font-bold text-brandGold hover:underline text-base">0306-3036421</a>
+                            <a href="https://wa.me/923063036421" target="_blank" rel="noopener noreferrer" class="text-xs bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 rounded-lg font-semibold">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> Chat
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between bg-gray-900 p-3 rounded-xl border border-gray-800">
+                            <a href="tel:03136701631" class="font-bold text-brandGold hover:underline text-base">0313-6701631</a>
+                            <a href="https://wa.me/923136701631" target="_blank" rel="noopener noreferrer" class="text-xs bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 rounded-lg font-semibold">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> Chat
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between bg-gray-900 p-3 rounded-xl border border-gray-800">
+                            <a href="tel:03091063394" class="font-bold text-brandGold hover:underline text-base">0309-1063394</a>
+                            <a href="https://wa.me/923091063394" target="_blank" rel="noopener noreferrer" class="text-xs bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 rounded-lg font-semibold">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> Chat
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Store Timings & Services Card -->
+            <div class="bg-white p-7 rounded-3xl shadow-md border border-gray-200 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-brandBlack text-brandGold flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-brandBlack mb-2">Store Hours & Services</h3>
+                    <ul class="space-y-3 text-sm text-gray-600 mt-4">
+                        <li class="flex justify-between border-b border-gray-100 pb-2">
+                            <span class="font-medium text-gray-800">Monday – Sunday</span>
+                            <span class="font-bold text-brandBlack">8:00 AM – 11:00 PM</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-100 pb-2">
+                            <span class="font-medium text-gray-800">Friday Prayer Break</span>
+                            <span class="font-bold text-amber-700">12:30 PM – 2:30 PM</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-100 pb-2">
+                            <span class="font-medium text-gray-800">Home Delivery</span>
+                            <span class="font-bold text-emerald-600">Available Daily</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium text-gray-800">Wholesale & Retail</span>
+                            <span class="font-bold text-brandBlack">Both Available</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-6 pt-4 border-t border-gray-100">
+                    <span class="text-xs text-gray-500 font-medium">Trusted by thousands of families in Kabirwala.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Footer -->
+    <footer class="bg-brandDark text-gray-300 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Brand Column with SVG Logo -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 flex-shrink-0">
+                            <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="47" fill="#111827" stroke="#F59E0B" stroke-width="4"/>
+                                <circle cx="50" cy="50" r="39" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="6 3"/>
+                                <path d="M63 34 C63 26, 37 26, 37 36 C37 46, 65 44, 65 59 C65 72, 35 72, 35 61" 
+                                      fill="none" stroke="#F59E0B" stroke-width="9" stroke-linecap="round"/>
+                                <polygon points="50,15 52,20 57,20 53,23 54,28 50,25 46,28 47,23 43,20 48,20" fill="#FBBF24"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-extrabold text-white">SIDDIQUI DEPARTMENTAL</h3>
+                            <p class="text-xs text-brandGold font-semibold">Store & Official Bazaar</p>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Your complete family shopping destination at Nawan Shaher Chowk, Kabirwala. Quality groceries, latest mobile phones, electronics, and easy installment plans under one roof.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-brandGold transition">Home</a></li>
+                        <li><a href="#categories" class="hover:text-brandGold transition">Departments & Categories</a></li>
+                        <li><a href="#products" class="hover:text-brandGold transition">Featured Products</a></li>
+                        <li><a href="#installments" class="hover:text-brandGold transition">Easy Installments</a></li>
+                        <li><a href="#order-form" class="hover:text-brandGold transition">Online Order Form</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Our Departments</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#products" onclick="setCategory('groceries')" class="hover:text-brandGold transition">Monthly Rashan & Groceries</a></li>
+                        <li><a href="#products" onclick="setCategory('electronics')" class="hover:text-brandGold transition">Smartphones & Accessories</a></li>
+                        <li><a href="#products" onclick="setCategory('installments')" class="hover:text-brandGold transition">Installment Electronics</a></li>
+                        <li><a href="#products" onclick="setCategory('cosmetics')" class="hover:text-brandGold transition">Cosmetics & Perfumes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Direct Contact -->
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Reach Us Directly</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-brandGold mt-1"></i>
+                            <span>Nawan Shaher Chowk, Kabirwala, Dist. Khanewal</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-brandGold"></i>
+                            <a href="tel:03063036421" class="hover:text-brandGold">0306-3036421</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-brandGold"></i>
+                            <a href="tel:03136701631" class="hover:text-brandGold">0313-6701631</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-brandGold"></i>
+                            <a href="tel:03091063394" class="hover:text-brandGold">0309-1063394</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>&copy; <span id="year"></span> Siddiqui Departmental Store & Official Bazaar. All Rights Reserved.</p>
+                <p>Nawan Shaher Chowk, Kabirwala • Designed for Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Action Button -->
+    <a href="https://wa.me/923063036421?text=Assalam-o-Alaikum%20Siddiqui%20Departmental%20Store!%20I%20want%20to%20place%20an%20order." 
+       target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+       class="fixed bottom-5 right-5 z-30 bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3.5 rounded-full shadow-2xl flex items-center gap-2.5 font-bold text-sm transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="hidden sm:inline">WhatsApp Order</span>
+    </a>
+
+    <!-- Slide-Over Shopping Cart Drawer -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <!-- Backdrop -->
+        <div onclick="toggleCart()" class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+        
+        <!-- Drawer Panel -->
+        <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col justify-between">
+            <!-- Drawer Header -->
+            <div class="p-5 bg-brandBlack text-white flex justify-between items-center border-b border-gray-800">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-bag-shopping text-brandGold text-xl"></i>
+                    <h3 class="font-extrabold text-lg">Your Shopping Cart</h3>
+                </div>
+                <button onclick="toggleCart()" class="p-2 text-gray-400 hover:text-white rounded-lg">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Cart Items Container -->
+            <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+                <!-- Populated dynamically -->
+            </div>
+
+            <!-- Drawer Footer -->
+            <div class="p-5 bg-brandLight border-t border-gray-200 space-y-4">
+                <div class="space-y-1.5 text-sm">
+                    <div class="flex justify-between text-gray-600">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal" class="font-bold text-brandBlack">Rs. 0</span>
+                    </div>
+                    <div class="flex justify-between text-gray-600">
+                        <span>Delivery (Kabirwala / Standard)</span>
+                        <span id="cart-delivery" class="font-bold text-emerald-600">Rs. 0</span>
+                    </div>
+                    <div class="flex justify-between text-base font-extrabold text-brandBlack pt-2 border-t border-gray-300">
+                        <span>Total Payable</span>
+                        <span id="cart-total" class="text-amber-600">Rs. 0</span>
+                    </div>
+                </div>
+
+                <button onclick="proceedToOrderForm()" class="w-full py-3.5 bg-brandGold hover:bg-brandGoldHover text-brandBlack font-extrabold rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                    Proceed to Order Form <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Confirmation Modal -->
+    <div id="order-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-gray-200 relative animate-fadeIn">
+            <button onclick="closeOrderModal()" class="absolute top-5 right-5 text-gray-400 hover:text-brandBlack">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <div class="text-center mb-6">
+                <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-3xl mx-auto mb-3">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h3 class="text-2xl font-extrabold text-brandBlack">Order Receipt Generated!</h3>
+                <p class="text-sm text-gray-600 mt-1">Thank you for shopping at Siddiqui Departmental Store & Official Bazaar.</p>
+            </div>
+
+            <div id="receipt-details" class="bg-brandLight p-4 rounded-2xl text-xs sm:text-sm space-y-2 text-gray-800 border border-gray-200 max-h-60 overflow-y-auto">
+                <!-- Receipt injected via JS -->
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <button onclick="sendOrderViaWhatsApp()" class="flex-1 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl shadow transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Send Receipt on WhatsApp
+                </button>
+                <button onclick="closeOrderModal()" class="py-3.5 px-5 bg-gray-200 hover:bg-gray-300 text-brandBlack font-bold rounded-xl transition">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Banner -->
+    <div id="toast" class="fixed bottom-20 right-5 z-50 hidden bg-brandBlack text-white border border-brandGold px-4 py-3 rounded-xl shadow-xl text-sm font-semibold flex items-center gap-2.5">
+        <i class="fa-solid fa-circle-check text-brandGold"></i>
+        <span id="toast-msg">Item added to cart!</span>
+    </div>
+
+    <!-- Application JavaScript -->
+    <script>
+        // Set Current Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Product Catalog Data (Realistic Pakistani Departmental & Electronics Store Items)
+        const products = [
+            {
+                id: 1,
+                name: "Dalda Cooking Oil (5 Liter Pouch)",
+                urdu: "ڈالڈا کوکنگ آئل 5 لیٹر",
+                category: "groceries",
+                price: 2680,
+                badge: "Best Seller",
+                icon: "fa-bottle-droplet",
+                desc: "100% pure & cholesterol-free cooking oil for healthy family meals."
+            },
+            {
+                id: 2,
+                name: "Super Kernel Basmati Rice (5 KG)",
+                urdu: "سپر کرنل باسمتی چاول",
+                category: "groceries",
+                price: 1750,
+                badge: "Export Quality",
+                icon: "fa-bowl-rice",
+                desc: "Extra-long aromatic aged Basmati rice, cleaned and double-polished."
+            },
+            {
+                id: 3,
+                name: "Tapal Danedar Tea Family Pack (900g)",
+                urdu: "ٹپال دانے دار چائے فیملی پیک",
+                category: "groceries",
+                price: 1590,
+                badge: "Fresh Stock",
+                icon: "fa-mug-hot",
+                desc: "Rich aroma and strong taste for your daily chai."
+            },
+            {
+                id: 4,
+                name: "Monthly Family Rashan Mega Box",
+                urdu: "ماہانہ فیملی راشن پیکج",
+                category: "groceries",
+                price: 8500,
+                badge: "Save Rs. 700",
+                icon: "fa-box-open",
+                desc: "Includes Flour 10kg, Oil 5L, Sugar 5kg, Rice 5kg, Daal, Tea & Spices."
+            },
+            {
+                id: 5,
+                name: "Redmi Note Series Smartphone (8GB/256GB)",
+                urdu: "ریڈمی اسمارٹ فون (نقد و اقساط)",
+                category: "electronics",
+                price: 54999,
+                badge: "PTA Approved",
+                icon: "fa-mobile-screen",
+                desc: "108MP Pro Camera, AMOLED Display, 5000mAh Fast Charging Battery."
+            },
+            {
+                id: 6,
+                name: "Infinix Hot / Smart Series (Easy Installment)",
+                urdu: "انفینکس اسمارٹ فون آسان اقساط",
+                category: "installments",
+                price: 36500,
+                badge: "Rs. 4,500/Mo",
+                icon: "fa-calendar-days",
+                desc: "Available on Cash or 6-Month Easy Installments at Nawan Shaher Chowk."
+            },
+            {
+                id: 7,
+                name: "Ultra Series 9 Smart Watch + AirPods Combo",
+                urdu: "اسمارٹ واچ اور ایئرپڈز کومبو",
+                category: "electronics",
+                price: 4200,
+                badge: "Hot Deal",
+                icon: "fa-clock",
+                desc: "AMOLED Bluetooth Calling Watch with Wireless Charging & Noise Cancel Pods."
+            },
+            {
+                id: 8,
+                name: "32-Inch HD Smart LED TV (Installment Plan)",
+                urdu: "32 انچ اسمارٹ ایل ای ڈی ٹی وی",
+                category: "installments",
+                price: 38000,
+                badge: "Rs. 4,800/Mo",
+                icon: "fa-tv",
+                desc: "Android Smart TV with YouTube, Netflix & 1-Year Official Warranty."
+            },
+            {
+                id: 9,
+                name: "L'Oreal & Garnier Skincare Gift Set",
+                urdu: "اسکن کیئر اور کاسمیٹکس سیٹ",
+                category: "cosmetics",
+                price: 3450,
+                badge: "100% Original",
+                icon: "fa-wand-magic-sparkles",
+                desc: "Complete face wash, serum, and moisturizing cream bundle."
+            },
+            {
+                id: 10,
+                name: "J. / Bonanza Signature Men's Perfume (100ml)",
+                urdu: "پریمیم پرفیوم 100 ملی لیٹر",
+                category: "cosmetics",
+                price: 3900,
+                badge: "Long Lasting",
+                icon: "fa-spray-can",
+                desc: "Premium woody & fresh fragrance ideal for daily wear and gifting."
+            },
+            {
+                id: 11,
+                name: "Surf Excel Washing Powder (4 KG Mega Bag)",
+                urdu: "سرف ایکسل واشنگ پاؤڈر 4 کلو",
+                category: "groceries",
+                price: 2150,
+                badge: "Value Pack",
+                icon: "fa-jug-detergent",
+                desc: "Tough stain removal with gentle care for all family clothes."
+            },
+            {
+                id: 12,
+                name: "DC Inverter 1.5 Ton AC (Installment Offer)",
+                urdu: "ڈی سی انورٹر اے سی آسان اقساط",
+                category: "installments",
+                price: 148000,
+                badge: "12-Month Plan",
+                icon: "fa-snowflake",
+                desc: "Energy-saving Heat & Cool Inverter AC available on easy monthly installments."
+            }
+        ];
+
+        let cart = [];
+        let currentCategory = 'all';
+
+        // Format PKR Currency
+        function formatPKR(amount) {
+            return 'Rs. ' + amount.toLocaleString('en-PK');
+        }
+
+        // Show Toast Notification
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2600);
+        }
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        // Toggle Cart Drawer
+        function toggleCart() {
+            document.getElementById('cart-drawer').classList.toggle('hidden');
+        }
+
+        // Category Selection
+        function setCategory(category) {
+            currentCategory = category;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === category) {
+                    btn.classList.remove('bg-brandLight', 'text-gray-700');
+                    btn.classList.add('bg-brandBlack', 'text-brandGold');
+                } else {
+                    btn.classList.remove('bg-brandBlack', 'text-brandGold');
+                    btn.classList.add('bg-brandLight', 'text-gray-700');
+                }
+            });
+            renderProducts();
+        }
+
+        function filterCategory(category) {
+            setCategory(category);
+            document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Render Product Cards
+        function renderProducts() {
+            const grid = document.getElementById('products-grid');
+            const query = document.getElementById('product-search').value.toLowerCase().trim();
+
+            const filtered = products.filter(p => {
+                const matchCat = currentCategory === 'all' || p.category === currentCategory;
+                const matchSearch = p.name.toLowerCase().includes(query) || p.desc.toLowerCase().includes(query);
+                return matchCat && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-12 bg-brandLight rounded-2xl">
+                        <i class="fa-solid fa-box-open text-4xl text-gray-400 mb-3"></i>
+                        <p class="font-bold text-gray-700">No matching products found in catalog.</p>
+                        <p class="text-xs text-gray-500 mt-1">You can still write any item name directly in our Order Form below!</p>
+                    </div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(product => `
+                <div class="bg-white rounded-2xl border border-gray-200 hover:border-brandGold shadow-sm hover:shadow-xl transition flex flex-col justify-between overflow-hidden group">
+                    <div>
+                        <!-- Product Visual Header -->
+                        <div class="relative h-40 bg-gradient-to-br from-brandBlack to-gray-800 flex items-center justify-center p-6">
+                            <span class="absolute top-3 left-3 bg-brandGold text-brandBlack text-[11px] font-extrabold px-2.5 py-1 rounded-lg shadow">
+                                ${product.badge}
+                            </span>
+                            <div class="w-16 h-16 rounded-2xl bg-white/10 border border-brandGold/30 flex items-center justify-center text-brandGold text-3xl group-hover:scale-110 transition">
+                                <i class="fa-solid ${product.icon}"></i>
+                            </div>
+                        </div>
+
+                        <!-- Product Details -->
+                        <div class="p-5">
+                            <p class="urdu-text text-xs text-amber-700 font-bold text-right">${product.urdu}</p>
+                            <h3 class="font-extrabold text-brandBlack text-base mt-1 leading-snug">${product.name}</h3>
+                            <p class="text-xs text-gray-500 mt-2 line-clamp-2">${product.desc}</p>
+                        </div>
+                    </div>
+
+                    <!-- Price & Add Button -->
+                    <div class="px-5 pb-5 pt-2 flex items-center justify-between border-t border-gray-100">
+                        <div>
+                            <span class="block text-[11px] text-gray-400">Price</span>
+                            <span class="text-lg font-black text-brandBlack">${formatPKR(product.price)}</span>
+                        </div>
+                        <button onclick="addToCart(${product.id})" class="px-4 py-2.5 bg-brandBlack hover:bg-brandGold text-wh
