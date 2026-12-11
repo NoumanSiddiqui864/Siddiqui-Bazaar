@@ -1,4 +1,4 @@
-<html>
+>html<
 <DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -378,7 +378,7 @@
                 <!-- Filter Tabs & Search -->
                 <div class="flex flex-col sm:flex-row gap-3">
                     <div class="relative">
-                        <input type="text" id="product-search" onkeyup="renderProducts()" placeholder="Search items (e.g. Shilajit, Oil, Mobile)..." 
+                        <input type="text" id="product-search" onkeyup="renderProducts()" placeholder="Search items (e.g. Oil, Mobile, Rice)..." 
                                class="w-full sm:w-64 pl-10 pr-4 py-2.5 bg-brandLight border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-brandGold">
                         <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-gray-400 text-sm"></i>
                     </div>
@@ -419,16 +419,46 @@
                 <div class="lg:col-span-8 space-y-4">
                     <span class="inline-block bg-brandGold text-brandBlack text-xs font-black px-3 py-1 rounded-full uppercase">
                         آسان اقساط پروگرام • Kabirwala Special
+                        pecial items at
+        <strong>Nawan Shehr Chowk, Kabirwala, District Khanewal</strong>.
+        Now offering <strong>20% OFF</strong> on <strong>Siddiqui Aftabi Shilajit (18g–22g)</strong> with
+        <strong>Cash &amp; Installment</strong> options via WhatsApp.
+      </p>
+      <a href="#order" class="btn">Place Order Now</a>
+    </div>
+    <div class="hero-logo-box">
+      <img src="logo.jpg" alt="Bazar Official Logo" />
+    </div>
+  </section>
+
+  <section id="featured" class="section">
+    <h2 class="section-title">Featured Product &amp; Offer</h2>
+    <div class="grid">
+      <div class="card featured-card">
+        <div>
+          <span class="badge">20% OFF • Cash &amp; Installment</span>
+          <h3>Siddiqui Aftabi Shilajit (18g – 22g)</h3>
+          <p>
+            Available on both <strong>Net Cash</strong> and easy <strong>Installment</strong> plans.
+            Order directly on WhatsApp with your preferred payment option.
+          </p>
+          <div class="price-box">
+            <span class="old-price">Rs. 2,250</span>
+            <span class="new-price">Rs. 1,800</span>
+            <span class="plan-note">Discount: 20% Off | Payment: Net Cash or Installment</span>
+          </div>
+        </div>
+        <a href="#order" onclick="selectShilajit()" class="btn card-btn">Order Shilajit Now</a>
                     </span>
                     <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight">
-                        Buy Smartphones, LED TVs, Home Appliances & Shilajit on <span class="text-brandGold">Easy Installments</span>
+                        Buy Smartphones, LED TVs & Home Appliances on <span class="text-brandGold">Easy Monthly Installments</span>
                     </h2>
                     <p class="text-gray-300 text-sm sm:text-base">
-                        Minimal documentation, quick verification in Kabirwala & surrounding areas, and flexible cash & installment options. Select "Easy Installment Inquiry" in the order form below to apply instantly!
+                        Minimal documentation, quick verification in Kabirwala & surrounding areas, and flexible 3 to 12-month installment plans. Select "Easy Installment Inquiry" in the order form below to apply instantly!
                     </p>
                     <div class="flex flex-wrap gap-4 pt-2 text-xs sm:text-sm text-gray-200">
                         <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brandGold"></i> CNIC Verification Only</span>
-                        <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brandGold"></i> Cash & Installment Options</span>
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brandGold"></i> Low Advance Payment</span>
                         <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brandGold"></i> Official Brand Warranty</span>
                     </div>
                 </div>
@@ -493,7 +523,7 @@
                                 Payment Method / ادائیگی کا طریقہ <span class="text-red-500">*</span>
                             </label>
                             <select id="payment-method" class="w-full px-4 py-3.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold">
-                                <option value="Cash on Delivery (COD)">Cash on Delivery / Net Cash (کیش آن ڈیلیوری)</option>
+                                <option value="Cash on Delivery (COD)">Cash on Delivery (کیش آن ڈیلیوری)</option>
                                 <option value="EasyPaisa / JazzCash">EasyPaisa / JazzCash Transfer</option>
                                 <option value="Bank Transfer">Online Bank Transfer</option>
                                 <option value="Easy Installment Inquiry">Easy Monthly Installment Plan (آسان اقساط)</option>
@@ -520,7 +550,7 @@
                                 <i class="fa-solid fa-rotate mr-1"></i> Sync Cart Items
                             </button>
                         </div>
-                        <textarea id="order-items-box" rows="4" required placeholder="Write items here (e.g., 1x Siddiqui Aftabi Shilajit 18g-22g - Rs. 1,800, 1x 5L Cooking Oil) or add products from the store above..."
+                        <textarea id="order-items-box" rows="4" required placeholder="Write items here (e.g., 1x 5L Cooking Oil, 5kg Super Kernel Rice, 1x Redmi Smartphone) or add products from the store above..."
                                   class="w-full px-4 py-3.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandGold"></textarea>
                     </div>
 
@@ -830,19 +860,8 @@
         // Set Current Year
         document.getElementById('year').textContent = new Date().getFullYear();
 
-        // Product Catalog Data (All previous items + Siddiqui Aftabi Shilajit 18g-22g at 20% off Rs. 1,800 vs Rs. 2,250)
+        // Product Catalog Data (Realistic Pakistani Departmental & Electronics Store Items)
         const products = [
-            {
-                id: 13,
-                name: "Siddiqui Aftabi Shilajit (18g – 22g)",
-                urdu: "صدیقی آفتابی شلاجیت (18 تا 22 گرام)",
-                category: "installments",
-                price: 1800,
-                oldPrice: 2250,
-                badge: "20% OFF • Cash & Installment",
-                icon: "fa-gem",
-                desc: "18g–22g pack at 20% discount (Rs. 1,800 instead of Rs. 2,250). Available on Net Cash & Installment."
-            },
             {
                 id: 1,
                 name: "Dalda Cooking Oil (5 Liter Pouch)",
@@ -1020,7 +1039,7 @@
 
             const filtered = products.filter(p => {
                 const matchCat = currentCategory === 'all' || p.category === currentCategory;
-                const matchSearch = p.name.toLowerCase().includes(query) || p.desc.toLowerCase().includes(query) || p.urdu.includes(query);
+                const matchSearch = p.name.toLowerCase().includes(query) || p.desc.toLowerCase().includes(query);
                 return matchCat && matchSearch;
             });
 
@@ -1053,4 +1072,12 @@
                             <h3 class="font-extrabold text-brandBlack text-base mt-1 leading-snug">${product.name}</h3>
                             <p class="text-xs text-gray-500 mt-2 line-clamp-2">${product.desc}</p>
                         </div>
-         
+                    </div>
+
+                    <!-- Price & Add Button -->
+                    <div class="px-5 pb-5 pt-2 flex items-center justify-between border-t border-gray-100">
+                        <div>
+                            <span class="block text-[11px] text-gray-400">Price</span>
+                            <span class="text-lg font-black text-brandBlack">${formatPKR(product.price)}</span>
+                        </div>
+                        <button onclick="addToCart(${product.id})" class="px-4 py-2.5 bg-brandBlack hover:bg-brandGold text-wh
